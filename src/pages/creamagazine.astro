@@ -1,0 +1,117 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import Papillon from "../assets/img/papillon.svg";
+import Badge from "../assets/icons/badge.svg";
+import Couverture from "../assets/img/couverture.webp";
+import Telechargement from "../assets/icons/telechargement.svg"
+---
+
+<Layout title="Création d'un magazine | Portfolio de Lucile Prothon">
+	<div class="bg-header px-6 py-8 text-text1 sm:px-10 lg:px-16">
+		<div class="mx-auto max-w-7xl">
+			<h1 class="font-teko text-h1 leading-none">Création d'un magazine</h1>
+		</div>
+	</div>
+
+	<div class="bg-background px-6 pb-16 pt-10 text-text1 sm:px-10 lg:px-16 lg:pt-14">
+		<div class="mx-auto max-w-7xl">
+			<div class="mb-8 flex flex-wrap gap-3 sm:gap-5">
+				<button class="rounded-md border border-btn-border-tag bg-btn-tag px-4 py-1 font-oxanium text-btn text-text2">
+					Terminé
+				</button>
+				<button class="rounded-md border border-btn-border-tag bg-btn-tag px-4 py-1 font-oxanium text-btn text-text2">
+					Pédagogique
+				</button>
+			</div>
+
+			<section class="grid items-stretch gap-10 lg:grid-cols-2 lg:gap-16">
+				<div class="order-2 flex min-w-0 flex-col lg:order-1">
+					<h2 class="mb-4 font-pridi text-explication font-bold">Explication</h2>
+					<div class="space-y-4 font-platypi text-body leading-relaxed">
+						<p>
+							Dans le cadre de mon parcours universitaire, l'une de nos professeures nous a demandé de concevoir un magazine pour le 19, CRAC, un centre d'art contemporain situé à Montbéliard.
+						</p>
+						<p>
+							Afin de mieux comprendre l'identité du lieu et de nous imprégner de l'ambiance de ses expositions, nous avons eu l'occasion de le visiter. Nous étions accompagnés d'un guide qui a pu répondre à nos questions et nous apporter des précisions sur le fonctionnement et l'univers du centre d'art
+						</p>
+
+                        <p>
+                            Nous avons ensuite commencé par analyser des magazines existants, en observant notamment leur structure, leur organisation et leurs différentes mises en page. Cette phase de recherche nous a permis d'étudier plusieurs approches éditoriales et de réfléchir à la manière dont nous pourrions construire notre propre proposition.
+                        </p>
+
+						<div class="my-2 flex min-h-[112px] w-full items-center justify-center sm:min-h-[160px]">
+							<Image
+								src={Papillon}
+								alt=""
+								aria-hidden="true"
+								class="h-auto w-[60%] max-w-[240px] rotate-[-5deg]"
+							/>
+						</div>
+						<p>
+							Par la suite, nous avons réalisé un chemin de fer ainsi qu'un brief créatif pour définir les grandes lignes de notre projet. Ces documents m'ont servi de base pour construire la mise en page de mon magazine et m'ont accompagnée tout au long de sa réalisation.
+						</p>
+						<p>
+                            La rédaction des textes n'était pas obligatoire pour ce projet. Nous pouvions tout à fait conserver du texte fictif en latin, comme celui généralement utilisé dans les templates de mise en page. Cependant, j'ai préféré aller plus loin en rédigeant de véritables articles afin de rendre mon magazine plus réaliste et de mieux me projeter dans le résultat final. Pour cela, j'ai travaillé en collaboration avec une IA, qui m'a accompagnée dans la coécriture des différents textes.
+						</p>
+
+                        <div class="my-2 flex min-h-[112px] w-full items-center justify-center sm:min-h-[160px]">
+							<Image
+								src={Papillon}
+								alt=""
+								aria-hidden="true"
+								class="h-auto w-[60%] max-w-[240px] rotate-[-5deg]"
+							/>
+						</div>
+                        <p>
+                            Puisque le 19, CRAC ne possède pas encore de magazine, nous avions une certaine liberté dans nos propositions. J'ai donc cherché à retranscrire au mieux l'ambiance du lieu et l'univers de ses expositions, en m'appuyant à la fois sur mes impressions lors de la visite et sur l'analyse de son site web.
+                        </p>
+                        <p>
+                            Ce projet m'a permis de découvrir davantage le travail de conception éditoriale, depuis les premières recherches jusqu'à la réalisation d'une proposition de magazine. Il m'a également donné l'occasion d'expérimenter la mise en page et de réfléchir à la manière de traduire l'identité d'un lieu culturel à travers un support imprimé.
+                        </p>
+					</div>
+
+					<div class="mt-6 flex flex-wrap items-center justify-between gap-3">
+						<a
+							href="/realisation"
+							class="inline-flex h-[30px] w-fit items-center gap-1 rounded-[6px] border border-text1 bg-btn-debloquer pl-2 pr-1 font-oxanium text-btn leading-none text-text1"
+						>
+							Tous les projets <Badge aria-hidden="true" class="ml-1 shrink-0" />
+						</a>
+					</div>
+				</div>
+
+				<div class="order-1 flex min-w-0 flex-col gap-5 lg:order-2">
+					<figure class="overflow-hidden">
+						<Image
+							src={Couverture}
+							alt="Couverture du magazine"
+							class="mx-auto h-auto w-full max-w-[330px] object-contain lg:max-w-[380px]"
+						/>
+						<figcaption class="text-center">Couverture du magazine</figcaption>
+					</figure>
+
+					<div class="mx-auto flex w-fit max-w-full flex-col gap-1">
+						<a href="/maquette_magazine_lucile_prothon.pdf" download class="grid w-full grid-cols-[2.5rem_minmax(0,1fr)] items-center gap-2 font-oxanium text-btn text-text1">
+							<Telechargement aria-hidden="true" class="shrink-0" />Télécharger le magazine
+						</a>
+						<a href="/brief_creatif_lucile_prothon.pdf" download class="grid w-full grid-cols-[2.5rem_minmax(0,1fr)] items-center gap-2 font-oxanium text-btn text-text1">
+							<Telechargement aria-hidden="true" class="shrink-0" />Télécharger le brief créatif
+						</a>
+						<a href="/ligne_editoriale_lucile_prothon.pdf" download class="grid w-full grid-cols-[2.5rem_minmax(0,1fr)] items-center gap-2 font-oxanium text-btn text-text1">
+							<Telechargement aria-hidden="true" class="shrink-0" />Télécharger la ligne éditoriale
+						</a>
+						<a href="/chemin_de_fer_lucile_prothon.pdf" download class="grid w-full grid-cols-[2.5rem_minmax(0,1fr)] items-center gap-2 font-oxanium text-btn text-text1">
+							<Telechargement aria-hidden="true" class="shrink-0" />Télécharger le chemin de fer
+						</a>
+					</div>
+
+					<div class="mt-2 text-right">
+						<h2 class="mb-1 font-pridi text-explication font-bold">Outils utilisés</h2>
+						<p class="font-platypi text-body">Krita, Affinity</p>
+					</div>
+				</div>
+			</section>
+		</div>
+	</div>
+</Layout>

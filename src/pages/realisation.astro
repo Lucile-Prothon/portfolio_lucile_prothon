@@ -22,12 +22,12 @@ const projetsDesignn = [
     { numero: "01", titre: "Création de logo", image: Pdesing1, lien: "/crealogo" },
   	{ numero: "02", titre: "Photographie en amateur", image: Pdesing2, lien : "/photo" },
 	{ numero: "03", titre: "Montage vidéo", image: Pdesing3, lien : "/montagevideo"},
+	{ numero : "04", titre : "Création d'un magazine", image : Pdesing3, lien : "/creamagazine"},
 ];
 
 const projetsDev = [
     { numero: "01", titre: "Les rives du territoire", image: Sdev1, lien: "/riveterritoire" },
-   	{ numero: "02", titre: "Hidden Voices", image: Sdev2, lien: "/hiddenvoices" },
-	{ numero: "03", titre: "Olyvia", image: Sdev3, lien: "/olyvia" },
+   	{ numero: "02", titre: "Olyvia", image: Sdev2, lien: "/olyvia" },
 ];
 ---
 
@@ -189,7 +189,7 @@ const projetsDev = [
 								src={projet.image}
 								alt=""
 								aria-hidden="true"
-								class="absolute left-[19%] top-[3%] h-[88%] w-[62%] object-cover"
+								class={`absolute top-[3%] h-[88%] ${projet.titre === "Olyvia" ? "left-[12%] w-[76%] object-contain" : "left-[19%] w-[62%] object-cover"}`}
 							/>
 						</div>
 						<svg
